@@ -1,2 +1,4 @@
 SESSION_COOKIE
 
+z3-env/
+__pycache__/
